@@ -1,5 +1,6 @@
 ## Detailed Features
 * Mine Holograms
+* Easy mine creation and management
 * Gradual / Instant Mine resets
 * Reset based on blocks left percentage
 * Blocks percentage based mine structure
