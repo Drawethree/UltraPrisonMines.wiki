@@ -14,7 +14,7 @@ _{} - Optional argument_
 * **/mines tp [name]** - Teleports you to a mine
 * **/mines list** - Shows you all mines in GUI
 * **/mines tool** - Gives you a selection tool to create a mine
-* **/mines migrate <plugin>** - Migrates data from other plugin. Supported: JetsPrisonMines, MineResetLite
+* **/mines migrate [plugin]** - Migrates data from other plugin. Supported: JetsPrisonMines, MineResetLite
 
 ***
 
